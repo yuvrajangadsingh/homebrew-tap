@@ -1,9 +1,9 @@
 cask "camber" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.6.5"
-  sha256 arm:   "558b67100d6b733f42b381be11d53c44cb4eb6afaea9978e1b353f3fd9904d0c",
-         intel: "c461d65e97dbb39616af1f025da72166d6c4aa209be4b92d7b8fca3c24e535fe"
+  version "0.6.6"
+  sha256 arm:   "f201766fd246d8e725423d50fcea06e0fc22d7e2042d601156e02cd7ed03472c",
+         intel: "d86f53e9217d287e0e0c0b050e910850088eb647d2b29052fd706275a4a97122"
 
   url "https://github.com/yuvrajangadsingh/camber/releases/download/v#{version}/camber-#{version}-#{arch}.dmg"
   name "camber"
